@@ -1,0 +1,15 @@
+menu_id,nama,kategori,harga_jual,food_cost,stasiun,margin_pct
+M01,Rendang Sapi,Lauk Utama,28000,21700,Dapur Utama,22.5
+M02,Dendeng Batokok,Lauk Utama,30000,23500,Dapur Utama,21.666666666666668
+M03,Ayam Pop,Lauk Utama,22000,14500,Dapur Utama,34.090909090909086
+M04,Ayam Goreng,Lauk Utama,20000,13000,Dapur Utama,35.0
+M05,Gulai Ikan,Lauk Utama,24000,16000,Dapur Utama,33.33333333333333
+M06,Gulai Tunjang,Lauk Utama,32000,20000,Dapur Utama,37.5
+M07,Telur Dadar,Lauk Utama,12000,6500,Dapur Utama,45.83333333333333
+M08,Sayur Singkong,Sayur,10000,5000,Dapur Utama,50.0
+M09,Nasi Putih,Nasi,5000,2000,Dapur Utama,60.0
+M10,Es Teh Manis,Minuman,8000,2500,Bar/Minuman,68.75
+M11,Es Jeruk,Minuman,9000,3000,Bar/Minuman,66.66666666666666
+M12,Kopi,Minuman,10000,3500,Bar/Minuman,65.0
+M13,Kerupuk,Pelengkap,3000,1200,Dapur Utama,60.0
+M14,Air Mineral,Minuman,5000,2000,Bar/Minuman,60.0

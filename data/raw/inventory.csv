@@ -1,0 +1,17 @@
+item_id,nama_bahan,stok,stok_minimum,satuan,harga_bahan_per_satuan
+B01,Daging Sapi,18,20,kg,130000
+B02,Ayam Kampung,25,15,kg,45000
+B03,Ikan,8,10,kg,55000
+B04,Tunjang,12,8,kg,60000
+B05,Telur,120,60,butir,2000
+B06,Singkong,30,15,kg,8000
+B07,Beras,150,50,kg,13000
+B08,Cabai Merah,6,8,kg,40000
+B09,Bawang Merah,10,6,kg,35000
+B10,Santan,40,20,liter,15000
+B11,Teh,5,3,kg,60000
+B12,Jeruk,15,10,kg,12000
+B13,Kopi,4,5,kg,90000
+B14,Kerupuk,200,100,pcs,1200
+B15,Minyak Goreng,25,10,liter,18000
+B16,Air Mineral,120,48,botol,2000
